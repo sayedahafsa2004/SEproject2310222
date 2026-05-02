@@ -1,0 +1,207 @@
+/* ============================================================
+   MindCare – pages.css  (inner pages)
+   ============================================================ */
+
+/* ── Page wrapper ──────────────────────────────────────────── */
+.page-header { margin-bottom: 24px; }
+.page-title  { font-family: var(--font-display); font-weight: 700; font-size: 22px; color: var(--gray-800); }
+.page-sub    { font-size: 13px; color: var(--gray-400); margin-top: 4px; }
+
+/* ── Filter Bar ────────────────────────────────────────────── */
+.filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.filter-btn {
+  padding: 7px 16px;
+  border-radius: 20px;
+  font-size: 12.5px;
+  font-weight: 600;
+  border: 1.5px solid var(--gray-200);
+  color: var(--gray-500);
+  background: var(--card-bg);
+  cursor: pointer;
+  transition: all var(--ease);
+}
+.filter-btn:hover { border-color: var(--primary-300); color: var(--primary-500); background: var(--primary-50); }
+.filter-btn.active { background: var(--primary-500); color: #fff; border-color: var(--primary-500); }
+
+/* ── Table ─────────────────────────────────────────────────── */
+.table-card { overflow: hidden; }
+.data-table { width: 100%; border-collapse: collapse; }
+.data-table thead th {
+  text-align: left;
+  padding: 13px 16px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--gray-400);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: var(--gray-50);
+  border-bottom: 1px solid var(--gray-100);
+}
+.data-table tbody tr {
+  border-bottom: 1px solid var(--gray-100);
+  transition: background var(--ease);
+}
+.data-table tbody tr:last-child { border-bottom: none; }
+.data-table tbody tr:hover { background: var(--primary-50); }
+.data-table td { padding: 13px 16px; font-size: 13px; color: var(--gray-700); vertical-align: middle; }
+
+/* ── Therapist Card Grid ───────────────────────────────────── */
+.therapist-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.therapist-card {
+  padding: 22px 20px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-align: center;
+}
+.therapist-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+
+.therapist-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #E0E7FF, #C7D2FE);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  margin: 0 auto 14px;
+}
+
+.therapist-name { font-weight: 700; font-size: 15px; color: var(--gray-800); margin-bottom: 3px; }
+.therapist-spec { font-size: 12px; color: var(--gray-500); margin-bottom: 8px; }
+.therapist-tags { display: flex; flex-wrap: wrap; gap: 5px; justify-content: center; margin-bottom: 14px; }
+.therapist-tag {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--primary-500);
+  background: var(--primary-50);
+  padding: 3px 9px;
+  border-radius: 12px;
+  border: 1px solid var(--primary-100);
+}
+
+.therapist-rating {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--warning);
+  margin-bottom: 14px;
+}
+.therapist-rating span { color: var(--gray-400); font-weight: 400; font-size: 11.5px; }
+
+/* ── Mood Log ──────────────────────────────────────────────── */
+.mood-log-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+.mood-picker { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
+.mood-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--gray-200);
+  cursor: pointer;
+  transition: all var(--ease);
+  font-size: 12px;
+  color: var(--gray-500);
+  font-weight: 500;
+  min-width: 70px;
+}
+.mood-option span.emoji { font-size: 24px; }
+.mood-option:hover { border-color: var(--primary-300); background: var(--primary-50); color: var(--primary-500); }
+.mood-option.selected { border-color: var(--primary-500); background: var(--primary-50); color: var(--primary-500); }
+
+/* ── Resource Page ─────────────────────────────────────────── */
+.resources-page-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.resource-page-card {
+  padding: 22px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.resource-page-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+
+.resource-page-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  background: var(--primary-50);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  margin-bottom: 14px;
+  transition: transform 0.2s;
+}
+.resource-page-card:hover .resource-page-icon { transform: scale(1.1); }
+.resource-page-title { font-weight: 700; font-size: 14px; color: var(--gray-800); margin-bottom: 6px; }
+.resource-page-desc  { font-size: 12.5px; color: var(--gray-500); line-height: 1.6; margin-bottom: 14px; }
+.resource-page-footer { display: flex; align-items: center; justify-content: space-between; }
+.resource-type-badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+.resource-duration { font-size: 11.5px; color: var(--gray-400); }
+
+/* ── Profile ───────────────────────────────────────────────── */
+.profile-hero {
+  padding: 28px;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 20px;
+}
+.profile-avatar-lg {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-400), var(--primary-600));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 32px;
+  font-weight: 700;
+  font-family: var(--font-display);
+  flex-shrink: 0;
+  box-shadow: 0 6px 20px rgba(108,99,255,0.30);
+}
+.profile-name  { font-family: var(--font-display); font-weight: 700; font-size: 20px; color: var(--gray-800); }
+.profile-email { font-size: 13px; color: var(--gray-400); margin-top: 4px; }
+.profile-role  {
+  margin-top: 8px;
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--primary-500);
+  background: var(--primary-50);
+  padding: 4px 12px;
+  border-radius: 20px;
+  border: 1px solid var(--primary-100);
+  text-transform: capitalize;
+}
