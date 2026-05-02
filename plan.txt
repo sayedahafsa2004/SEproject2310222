@@ -1,0 +1,22 @@
+mindcare/
+├── index.html (dashboard - redirects to login if not auth'd)
+├── login.html
+├── register.html
+├── appointments.html
+├── mood.html
+├── resources.html
+├── therapists.html
+├── chatbot.html
+├── css/
+│   ├── style.css (global)
+│   ├── dashboard.css
+│   ├── auth.css
+│   └── components.css
+└── js/
+    ├── api.js
+    ├── auth.js
+    ├── dashboard.js
+    ├── appointments.js
+    ├── mood.js
+    ├── chatbot.js
+    └── sidebar.js
